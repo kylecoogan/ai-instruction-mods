@@ -1,0 +1,5 @@
+{
+  "name": "usage-pace",
+  "description": "Warns when you're burning through your 5-hour or weekly limits faster than the window allows",
+  "types": "./types/index.d.ts"
+}
