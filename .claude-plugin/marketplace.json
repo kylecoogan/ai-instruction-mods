@@ -1,0 +1,14 @@
+{
+  "name": "ai-instruction-mods",
+  "description": "Optional Claude Code plugins for the AI Instruction System.",
+  "owner": {
+    "name": "kylecoogan"
+  },
+  "plugins": [
+    {
+      "name": "usage-pace",
+      "source": "./plugins/usage-pace",
+      "description": "Track 5-hour and weekly usage limits and check your pace with /pace."
+    }
+  ]
+}
